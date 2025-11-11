@@ -1,0 +1,31 @@
+# Core dependencies
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.4.0
+tqdm>=4.62.0
+
+# Deep learning
+torch>=1.10.0
+torchvision>=0.11.0
+
+# Data handling
+pandas>=1.3.0
+h5py>=3.1.0
+
+# Visualization
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Optional: For advanced FDTD simulation (if needed)
+# meep>=1.20.0  # Uncomment if using Meep for accurate FDTD
+
+# Development tools
+pytest>=6.2.0
+black>=21.0
+flake8>=3.9.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Documentation
+sphinx>=4.0.0
+sphinx-rtd-theme>=0.5.0
